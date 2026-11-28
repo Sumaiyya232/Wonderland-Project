@@ -1,0 +1,15 @@
+#levelMessage {
+    display: none;
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #211331;
+    color: #ffd6ff;
+    border: 4px solid #ff7bd5;
+    padding: 20px 35px;
+    text-align: center;
+    z-index: 99999;
+    font-family: monospace;
+    box-shadow: 0 0 25px #ff7bd5;
+}
